@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "USB1055-GF-L-A")(type "KiCad")(uri "${KIPRJMOD}/libs/USB1055-GF-L-A/USB1055-GF-L-A.kicad_sym")(options "")(descr ""))
+)

@@ -1,0 +1,178 @@
+(footprint "B0505S-1W"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "DCDC-Converter, TRACO, TBA1-xxxx, 1W, Rev. May 21. 2025, https://www.tracopower.com/products/tba1.pdf, generated with kicad-footprint-generator StandardBox_generator.py")
+	(tags "DCDC-Converter TRACO TBA1 THT SIP-4 1W")
+	(property "Reference" "J1"
+		(at 1.65 -3.48 180)
+		(layer "F.SilkS")
+		(uuid "622c0f5d-a144-41fd-bdc3-7d01a6c1e2ba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Conn_01x04_Socket"
+		(at 1.65 11.1 180)
+		(layer "F.Fab")
+		(uuid "2762020a-1889-466f-a26e-25f9ea01c3d4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f643f357-9155-4258-8e62-acb5cb92c8d1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x04, script generated"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dcc74e51-fab4-45c5-9197-1b155fe39ada")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.00141 9.699472)
+		(end -2.00141 0.395472)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5a4e5b4a-de41-435c-9f08-c243b051d271")
+	)
+	(fp_line
+		(start -2 -0.4)
+		(end -2 -2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d6012299-0a23-4eb0-8384-b7bee0a0b69c")
+	)
+	(fp_poly
+		(pts
+			(xy -1.96 0) (xy -2.43 0.34) (xy -2.43 -0.34)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "423580fd-973f-498d-a913-1821a227c61b")
+	)
+	(fp_rect
+		(start 1 -2.05)
+		(end 11 9.65)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "782d52dc-3802-463a-8211-0ad052d10e4e")
+	)
+	(fp_poly
+		(pts
+			(xy -2.1 -2.23) (xy 11.15 -2.23) (xy 11.15 9.8) (xy -2.1 9.8)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c2656abe-45e3-4548-ba68-7977f36eb9cd")
+	)
+	(fp_poly
+		(pts
+			(xy -1.35 -1.03) (xy -1.35 9.65) (xy 8.65 9.65) (xy 8.65 -2.03) (xy -0.35 -2.03)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "11955432-938d-46c7-bf5d-5925c2b78ae1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.65 3.81 180)
+		(layer "F.Fab")
+		(uuid "0006d57e-0c90-4f1b-ade6-2b202368b133")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.138889)
+		(uuid "590b6187-c4e0-4efb-ad34-6542a4bded61")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4d504be9-dd91-4c3b-a970-662eeeba5f18")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5.079999)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d631ef51-4b8b-4f16-8d49-ca4021efb369")
+	)
+	(pad "4" thru_hole circle
+		(at 0 7.62)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "35f260d1-bb6d-4152-895c-cab62ef3f6ea")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TBA1-xxxx_THT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
